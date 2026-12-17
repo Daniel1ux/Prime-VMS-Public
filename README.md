@@ -172,9 +172,9 @@ and the `pack-*.zip` files) to a folder, then run as administrator:
 
 | Version | Date | Installer | In-app updates |
 |---|---|---|---|
-| [2.35.0](https://github.com/Daniel1ux/Prime-VMS-Public/releases/tag/v2.35.0) (recommended) | 2026-12-04 | `PrimeVMS-Setup-2.35.0.exe`, 653 MB | Yes |
+| [2.36.0](https://github.com/Daniel1ux/Prime-VMS-Public/releases/tag/v2.36.0) (recommended) | 2026-12-17 | `PrimeVMS-Setup-2.36.0.exe`, 653 MB | Yes |
+| [2.35.0](https://github.com/Daniel1ux/Prime-VMS-Public/releases/tag/v2.35.0) | 2026-12-04 | `PrimeVMS-Setup-2.35.0.exe`, 653 MB | Yes |
 | [2.34.0](https://github.com/Daniel1ux/Prime-VMS-Public/releases/tag/v2.34.0) | 2026-11-30 | `PrimeVMS-Setup-2.34.0.exe`, 653 MB | Yes |
-| [2.33.0](https://github.com/Daniel1ux/Prime-VMS-Public/releases/tag/v2.33.0) | 2026-11-20 | `PrimeVMS-Setup-2.33.0.exe`, 653 MB | Yes |
 
 Only the three latest versions are listed. Any earlier installation updates straight to the
 latest version from inside the app. If you run version 1.4.0 or earlier, install the latest
@@ -187,14 +187,14 @@ not record or show video. The first activation includes a 30-day Professional tr
 ### Verify the download
 
 ```powershell
-Get-FileHash .\PrimeVMS-Setup-2.35.0.exe -Algorithm SHA256
+Get-FileHash .\PrimeVMS-Setup-2.36.0.exe -Algorithm SHA256
 ```
 
 | File | SHA-256 |
 |---|---|
+| `PrimeVMS-Setup-2.36.0.exe` | `D907C2400E7538799E2595063B8321BB3C978AC841F5DD565F64B5A3E2BF173D` |
 | `PrimeVMS-Setup-2.35.0.exe` | `8E3E8409FBA09CF58B1754BE0D3029CE4BEA913A6D111407D58CBB00D873FA16` |
 | `PrimeVMS-Setup-2.34.0.exe` | `E84854F0491BFACA6A94B43017900F7581F51421C4EE7D381AAEC29F33CF1962` |
-| `PrimeVMS-Setup-2.33.0.exe` | `306898566702EA372E341814378F76F34793BB694ADE0F5C9AFCC4B0497809BE` |
 
 ## FAQ
 
