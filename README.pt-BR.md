@@ -175,9 +175,9 @@ administrador:
 
 | Versão | Data | Instalador | Atualização pelo app |
 |---|---|---|---|
-| [2.36.1](https://github.com/Daniel1ux/Prime-VMS-Public/releases/tag/v2.36.1) (recomendada) | 17/12/2026 | `PrimeVMS-Setup-2.36.1.exe`, 653 MB | Sim |
+| [2.37.0](https://github.com/Daniel1ux/Prime-VMS-Public/releases/tag/v2.37.0) (recomendada) | 25/12/2026 | `PrimeVMS-Setup-2.37.0.exe`, 653 MB | Sim |
+| [2.36.1](https://github.com/Daniel1ux/Prime-VMS-Public/releases/tag/v2.36.1) | 17/12/2026 | `PrimeVMS-Setup-2.36.1.exe`, 653 MB | Sim |
 | [2.36.0](https://github.com/Daniel1ux/Prime-VMS-Public/releases/tag/v2.36.0) | 17/12/2026 | `PrimeVMS-Setup-2.36.0.exe`, 653 MB | Sim |
-| [2.35.0](https://github.com/Daniel1ux/Prime-VMS-Public/releases/tag/v2.35.0) | 04/12/2026 | `PrimeVMS-Setup-2.35.0.exe`, 653 MB | Sim |
 
 Ficam publicadas só as três últimas versões. Qualquer instalação anterior atualiza direto
 para a mais recente pelo app. Quem usa a versão 1.4.0 ou anterior deve instalar a mais
@@ -190,14 +190,14 @@ nem mostra vídeo. A primeira ativação traz 30 dias de avaliação do Professi
 ### Conferir o download
 
 ```powershell
-Get-FileHash .\PrimeVMS-Setup-2.36.1.exe -Algorithm SHA256
+Get-FileHash .\PrimeVMS-Setup-2.37.0.exe -Algorithm SHA256
 ```
 
 | Arquivo | SHA-256 |
 |---|---|
+| `PrimeVMS-Setup-2.37.0.exe` | `CA1FD3FBD35400B33B79AB2E2669DB4B2D31AF393CD2712E32509A6EC2C7BC6E` |
 | `PrimeVMS-Setup-2.36.1.exe` | `719B792F5A8FC25C8F55C40C12D5AD0B9DEB0A5A5E131A2CAFE86A9DF122E847` |
 | `PrimeVMS-Setup-2.36.0.exe` | `D907C2400E7538799E2595063B8321BB3C978AC841F5DD565F64B5A3E2BF173D` |
-| `PrimeVMS-Setup-2.35.0.exe` | `8E3E8409FBA09CF58B1754BE0D3029CE4BEA913A6D111407D58CBB00D873FA16` |
 
 ## Perguntas frequentes
 
